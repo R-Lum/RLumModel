@@ -61,7 +61,7 @@ further \code{RLum}-functions.
 This function models luminescence signals for quartz based on published physical models.
 It is possible to simulate TL, (CW-) OSL, RF measurements in a arbitrary sequence. This
 sequence is defined as a \link{list} of certain aberrations. Furthermore it is possible to
-load a sequence direct from the Risø Sequence Editor. The output is an \link[Luminescence:RLum.Analysis-class]{Luminescence::RLum.Analysis} object and so the plots are done by the \link[Luminescence:plot_RLum.Analysis]{Luminescence::plot_RLum.Analysis} function.
+load a sequence direct from the Risø Sequence Editor. The output is an \link[Luminescence:RLum.Analysis-class]{Luminescence::RLum.Analysis} object and so the plots are done by the \link[Luminescence:plot_RLum]{Luminescence::plot_RLum} function.
 If a SAR sequence is simulated the plot output can be disabled and SAR analyse functions
 can be used.
 }
