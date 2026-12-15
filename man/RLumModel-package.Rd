@@ -62,6 +62,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Johannes Friedrich \email{johannes.friedrich@posteo.de} (\href{https://orcid.org/0000-0002-0805-9547}{ORCID}) [translator]
   \item Sebastian Kreutzer (\href{https://orcid.org/0000-0002-0734-2199}{ORCID}) [thesis advisor]
   \item Christoph Schmidt (\href{https://orcid.org/0000-0002-2309-3209}{ORCID}) [thesis advisor]
 }

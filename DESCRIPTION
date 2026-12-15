@@ -50,8 +50,8 @@ Collate:
   simulate_TL.R
   translate_sequence.R
   trace_ParameterStateEvolution.R
-RoxygenNote: 7.3.3
 Encoding: UTF-8
 LazyData: true
 VignetteBuilder: R.rsp
 LinkingTo: Rcpp (>= 1.1.0), RcppArmadillo (>= 15.0.2-2)
+Config/roxygen2/version: 8.1.2
